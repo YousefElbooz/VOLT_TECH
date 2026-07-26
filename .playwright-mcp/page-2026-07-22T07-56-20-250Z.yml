@@ -1,0 +1,114 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "VOLT_TECH" [ref=e3] [cursor=pointer]:
+      - /url: http://127.0.0.1:8000
+    - navigation [ref=e4]:
+      - link "Shop" [ref=e5] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/shop
+      - link "Track Order" [ref=e6] [cursor=pointer]:
+        - /url: "#"
+      - link "Cart" [ref=e7] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/cart
+      - link "Login" [ref=e8] [cursor=pointer]:
+        - /url: http://127.0.0.1:8000/login
+    - link "shopping_cart" [ref=e10] [cursor=pointer]:
+      - /url: http://127.0.0.1:8000/cart
+  - main [ref=e12]:
+    - main [ref=e13]:
+      - heading "Checkout" [level=1] [ref=e14]
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - heading "local_shipping Shipping Address" [level=2] [ref=e19]:
+              - generic [ref=e20]: local_shipping
+              - text: Shipping Address
+            - generic [ref=e21]:
+              - generic [ref=e22]:
+                - generic [ref=e23]: Full Name
+                - textbox "ELON MUSK" [ref=e24]
+              - generic [ref=e25]:
+                - generic [ref=e26]: Address
+                - textbox "123 NEURALINK WAY" [ref=e27]
+              - generic [ref=e28]:
+                - generic [ref=e29]: City
+                - textbox "MARS BASE ALPHA" [ref=e30]
+              - generic [ref=e31]:
+                - generic [ref=e32]: Zip Code
+                - textbox "42069" [ref=e33]
+          - generic [ref=e34]:
+            - heading "speed Shipping Method" [level=2] [ref=e35]:
+              - generic [ref=e36]: speed
+              - text: Shipping Method
+            - generic [ref=e37]:
+              - generic [ref=e39] [cursor=pointer]:
+                - generic [ref=e40]:
+                  - generic [ref=e41]: package_2
+                  - generic [ref=e42]:
+                    - paragraph [ref=e43]: Standard
+                    - paragraph [ref=e44]: 5-7 Business Days
+                - generic [ref=e45]: FREE
+              - generic [ref=e47] [cursor=pointer]:
+                - generic [ref=e48]:
+                  - generic [ref=e49]: bolt
+                  - generic [ref=e50]:
+                    - paragraph [ref=e51]: Express
+                    - paragraph [ref=e52]: 2-3 Business Days
+                - generic [ref=e53]: $19.00
+              - generic [ref=e55] [cursor=pointer]:
+                - generic [ref=e56]:
+                  - generic [ref=e57]: rocket_launch
+                  - generic [ref=e58]:
+                    - paragraph [ref=e59]: Overnight
+                    - paragraph [ref=e60]: Next Business Day
+                - generic [ref=e61]: $45.00
+          - generic [ref=e62]:
+            - generic [ref=e63]:
+              - generic [ref=e64]: lock
+              - paragraph [ref=e65]: Encrypted Connection
+              - paragraph [ref=e66]: Your data is harder to crack than our competitors' screens.
+            - generic [ref=e67]:
+              - generic [ref=e68]: verified
+              - paragraph [ref=e69]: Authentic Tech
+              - paragraph [ref=e70]: Verified hardware only. No knock-offs, no regrets.
+        - complementary [ref=e71]:
+          - generic [ref=e72]:
+            - heading "Order Summary" [level=2] [ref=e73]
+            - generic [ref=e74]:
+              - generic [ref=e78]:
+                - paragraph [ref=e79]: VOLT_KEY PRO X
+                - paragraph [ref=e80]: "Qty: 1"
+                - paragraph [ref=e81]: $199.00
+              - generic [ref=e85]:
+                - paragraph [ref=e86]: VOLT_EARS V2
+                - paragraph [ref=e87]: "Qty: 1"
+                - paragraph [ref=e88]: $349.00
+            - generic [ref=e89]:
+              - generic [ref=e90]:
+                - generic [ref=e91]: Subtotal
+                - generic [ref=e92]: $548.00
+              - generic [ref=e93]:
+                - generic [ref=e94]: Shipping
+                - generic [ref=e95]: FREE
+              - generic [ref=e96]:
+                - generic [ref=e97]: Tax (Estimated)
+                - generic [ref=e98]: $43.84
+              - generic [ref=e99]:
+                - generic [ref=e100]: Total
+                - generic [ref=e101]: $591.84
+            - button "Continue to Payment arrow_forward" [ref=e102]:
+              - text: Continue to Payment
+              - generic [ref=e103]: arrow_forward
+            - paragraph [ref=e104]: Secure Transaction Provided by VOLT_SAFE
+  - contentinfo [ref=e105]:
+    - generic [ref=e106]:
+      - generic [ref=e107]: VOLT_TECH
+      - paragraph [ref=e108]: © 2024 VOLT_TECH ELECTRONICS. NO REFUNDS. NO REGRETS.
+    - generic [ref=e109]:
+      - link "Sitemap" [ref=e110] [cursor=pointer]:
+        - /url: "#"
+      - link "Privacy" [ref=e111] [cursor=pointer]:
+        - /url: "#"
+      - link "Terms" [ref=e112] [cursor=pointer]:
+        - /url: "#"
+      - link "Support" [ref=e113] [cursor=pointer]:
+        - /url: "#"
